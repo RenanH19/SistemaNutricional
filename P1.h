@@ -26,7 +26,7 @@ typedef struct {
     char descricao[100]; // Espaço para o nome do alimento
     float energia;
     float proteina;
-    Categoria categoria; // Usando o nosso enum aqui!
+    Categoria categoria; // Usando a enum/variavel que criamos
 } Alimento;
 
 Categoria converterStringParaCategoria(const char* texto);
