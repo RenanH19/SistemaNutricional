@@ -23,14 +23,13 @@ typedef enum {
 // 2. Definindo a Struct para o Alimento
 typedef struct {
     int numero;
-    char descricao[100]; // Espaço para o nome do alimento
+    char descricao[100];
     float energia;
     float proteina;
-    Categoria categoria; // Usando a enum/variavel que criamos
+    Categoria categoria;
 } Alimento;
 
 Categoria converterStringParaCategoria(const char* texto);
-
-void gravarDadosBinario(const char *dadosLeitura, const char *dadosSaida); //adicionar assinatura da função para gravar os dados no binário
+void gravarDadosBinario(const char *dadosLeitura, const char *dadosSaida);
 
 #endif
