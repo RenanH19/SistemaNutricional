@@ -31,4 +31,6 @@ typedef struct {
 
 Categoria converterStringParaCategoria(const char* texto);
 
+void gravarDadosBinario(const char *dadosLeitura, const char *dadosSaida); //adicionar assinatura da função para gravar os dados no binário
+
 #endif
